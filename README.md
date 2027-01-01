@@ -1,6 +1,6 @@
 # Pragathish S — Portfolio Website
 
-A personal student portfolio showcasing my education, technical skills, projects, certifications and ways to connect.
+A personal portfolio as a first-year B.Tech Computer Science and Business Systems student, showcasing my education, beginner-level technical skills, projects, certifications and ways to connect.
 
 ## Built with
 - HTML5
@@ -11,7 +11,7 @@ A personal student portfolio showcasing my education, technical skills, projects
 - Introduction and about
 - Education
 - Technical skills
-- Projects: SpectraSense and Industrial Waste Exchange
+- Projects: SpectraSense, Industrial Waste Exchange and Vision Vest
 - Certifications and technical events
 - Contact links
 
@@ -28,5 +28,5 @@ A personal student portfolio showcasing my education, technical skills, projects
 
 ## Author
 Pragathish S  
-B.Tech Computer Science and Business Systems  
+First-Year B.Tech Computer Science and Business Systems  
 KPR Institute of Engineering and Technology
