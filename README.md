@@ -28,5 +28,5 @@ A personal student portfolio showcasing my education, technical skills, projects
 
 ## Author
 Pragathish S  
-B.E. Computer Science and Business Systems  
+B.Tech Computer Science and Business Systems  
 KPR Institute of Engineering and Technology
